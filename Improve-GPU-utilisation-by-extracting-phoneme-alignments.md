@@ -1,7 +1,11 @@
+**TLDR;** Monotonic alignment search is not parallel. Once it is learnt save it and train on it
+
+---
+
 When Matcha-TTS is trained enough that its alignment plots are not changing drastically, one can extract and train on these alignments. This improves GPU utilisation and makes training even faster as you can increase the batch size without any overhead due to GPU parallelization over batches.
 
 
-Another benefit is getting phoneme-wise alignments in the number of mel frames, which you can multiply by hop size and divide by sample rate (default:256 / 22050) to get information in seconds. Could be useful for analysis.
+Another benefit is getting **phoneme-wise alignments in the number of mel frames**, which you can multiply by hop size and divide by sample rate (default:256 / 22050) to get information in seconds. Could be useful for analysis.
 
 
 
