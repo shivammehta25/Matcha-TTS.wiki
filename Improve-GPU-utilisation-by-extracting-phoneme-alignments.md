@@ -21,7 +21,7 @@ data/
     ├── test.txt
     ├── train.txt
     ├── val.txt
-    └── wavs
+    └── wavs/
 ```
 Then you can extract the phoneme level alignments from a Trained Matcha-TTS model using:
 ```bash
@@ -47,7 +47,7 @@ data/
     ├── test.txt
     ├── train.txt
     ├── val.txt
-    └── wavs
+    └── wavs/
 ```
 Each file will have a `.npy` alginments and JSON alignment output which will look similar to:
 
